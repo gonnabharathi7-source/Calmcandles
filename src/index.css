@@ -1,0 +1,46 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-forest-950 text-offwhite antialiased;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+}
+
+@layer components {
+  .card {
+    @apply bg-forest-850 border border-forest-700 rounded-2xl;
+  }
+  .btn-primary {
+    @apply bg-emeraldx text-forest-950 font-semibold rounded-xl px-4 py-2.5 transition-all duration-200 hover:bg-emeraldx-soft hover:shadow-[0_0_20px_rgba(52,211,153,0.25)] active:scale-[0.98] disabled:opacity-40 disabled:pointer-events-none;
+  }
+  .btn-ghost {
+    @apply border border-forest-600 text-offwhite/80 rounded-xl px-4 py-2.5 transition-all duration-200 hover:bg-forest-800 hover:text-offwhite active:scale-[0.98] disabled:opacity-40 disabled:pointer-events-none;
+  }
+  .input-field {
+    @apply w-full bg-forest-900 border border-forest-600 rounded-xl px-3.5 py-2.5 text-offwhite placeholder-offwhite/30 focus:outline-none focus:border-emeraldx focus:ring-1 focus:ring-emeraldx/40 transition-colors;
+  }
+  .tab-btn {
+    @apply flex flex-col items-center gap-1 px-3 py-2 rounded-xl text-[11px] font-medium transition-all duration-200;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #131c19;
+}
+::-webkit-scrollbar-thumb {
+  background: #2f443b;
+  border-radius: 8px;
+}

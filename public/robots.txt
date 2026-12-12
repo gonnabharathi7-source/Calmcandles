@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://calmcandles-financia-1l7g.bolt.host/sitemap.xml

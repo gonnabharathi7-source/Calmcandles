@@ -1,0 +1,17 @@
+{
+  "name": "CalmCandles - Calm Money Learning",
+  "short_name": "CalmCandles",
+  "description": "Educational financial psychology, business learning and safe paper-trading practice. 100% virtual, zero real money. Created by Gnanakeerthana.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0F1715",
+  "theme_color": "#0F1715",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
